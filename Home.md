@@ -28,7 +28,7 @@ Al elegir por la ventana, tendras que pasar varias pruebas hasta salir definitiv
 ![2022-05-27 (11)](https://user-images.githubusercontent.com/80750477/170793899-05205df5-be49-405d-86b1-2d493e7ca4ae.png)
 ![2022-05-27 (12)](https://user-images.githubusercontent.com/80750477/170793904-da17666b-3b5f-4813-abf9-092cabb23942.png)
 
-![2022-05-27 (13)](https://user-images.gi
+
 ![2022-05-27 (15)](https://user-images.githubusercontent.com/80750477/170793937-c5271f44-002c-4522-902e-6eb1608d45c8.png)
 
 ![2022-05-27 (16)](https://user-images.githubusercontent.com/80750477/170793962-49d174ef-2c48-40c1-aa57-48a4f3122286.png)
