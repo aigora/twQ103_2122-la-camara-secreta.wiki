@@ -30,7 +30,7 @@ Al elegir por la ventana, tendras que pasar varias pruebas hasta salir definitiv
 
 ![2022-05-27 (13)](https://user-images.gi
 ![2022-05-27 (15)](https://user-images.githubusercontent.com/80750477/170793937-c5271f44-002c-4522-902e-6eb1608d45c8.png)
-thubusercontent.com/80750477/170793916-d607276f-78ee-449b-9ab1-9aa8f3a41198.png)
+
 ![2022-05-27 (16)](https://user-images.githubusercontent.com/80750477/170793962-49d174ef-2c48-40c1-aa57-48a4f3122286.png)
 ![2022-05-27 (17)](https://user-images.githubusercontent.com/80750477/170793976-1f38697b-53b4-4e90-be0b-58dba5d89680.png)
 Una vez acabado el juego, te inserta en una tienda para poder canjear tus criptomonedas segun la opcion que desee
